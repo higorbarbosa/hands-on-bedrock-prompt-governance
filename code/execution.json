@@ -1,0 +1,8 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {"Effect":"Allow","Action":"bedrock:GetPrompt","Resource":"arn:aws:bedrock:us-east-1:ACCOUNT_ID:prompt/PROMPT_ID:*"},
+    {"Effect":"Allow","Action":"bedrock:InvokeModel","Resource":"arn:aws:bedrock:us-east-1::foundation-model/amazon.nova-lite-v1:0"},
+    {"Effect":"Allow","Action":["logs:CreateLogGroup","logs:CreateLogStream","logs:PutLogEvents"],"Resource":["arn:aws:logs:us-east-1:ACCOUNT_ID:log-group:/aws/lambda/PromptPilot163","arn:aws:logs:us-east-1:ACCOUNT_ID:log-group:/aws/lambda/PromptPilot163:*"]}
+  ]
+}
